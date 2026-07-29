@@ -14,7 +14,8 @@ export default function HeroButtons() {
           <FaUser />
           <div>
             <strong>CLIENTE FINAL</strong>
-            <span>Quero assinar agora - valor do plano completo -R$ 30 Reais</span>
+            <span>Quero assinar agora
+              VALOR DO PLANO COMPLETO -R$ 30 Reais</span>
           </div>
         </button>
       </a>
